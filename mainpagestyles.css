@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+}
+.columns{
+    display: flex; 
+    flex-direction: row;
+    width: 100%;
+    font-size: 1.5rem;
+}
+.col{
+    color: blue;
+    flex: 1;
+    padding: 15px;
+    height: 90vh;
+}
+.col ul{
+    list-style-type: none;
+}
+.col li{
+    padding: 0.8rem;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+}
+.navbar {
+    height: 10vh;
+    width: 100%;
+    background-color: rgba(213, 122, 122, 1);
+}
+.f1{
+    background-color: rgba(150, 41, 35, 0.1);
+}
+.f2 {
+    background-color: rgba(103, 80, 164, 0.1);
+}
+.f3{
+    background-color: rgba(232, 222, 248, 1); 
+}
+.f4{
+    background-color: rgba(213, 160, 231, 0.17);
+}
+
+
+.close-button {
+    width: 52px;
+    height: 52px;
+    border: none;
+    background-color: rgba(150, 41, 35, 0.1);
+    cursor: pointer;
+    background-image: url('data:image/svg+xml;utf8,<svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M52 3.42383L29.4238 26L52 48.5762L48.5762 52L26 29.4238L3.42383 52L0 48.5762L22.5762 26L0 3.42383L3.42383 0L26 22.5762L48.5762 0L52 3.42383Z" fill="%23171616" fill-opacity="0.78"/></svg>');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}

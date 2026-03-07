@@ -34,16 +34,16 @@
     width: 100%;
     background-color: rgba(213, 122, 122, 1);
 }
-.f1 {
+#f1 {
     background-color: rgba(150, 41, 35, 0.1);
 }
-.f2 {
+#f2 {
     background-color: rgba(103, 80, 164, 0.1);
 }
-.f3{
+#f3{
     background-color: rgba(232, 222, 248, 1); 
 }
-.f4{
+#f4{
     background-color: rgba(213, 160, 231, 0.17);
 }
 

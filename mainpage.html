@@ -6,10 +6,23 @@
     <title>ToDoList</title>
     <link rel="stylesheet" href="mainpagestyles.css">
 </head>
-<body>
-    <div class="navbar">
+<body>    
+    <div class="hidden" id="addPopup">
+        <div class="addColumnPopup">
+            <div class="corner">
+                <button class="close-button margs"></button>
+            </div>
+        </div>
     </div>
+    <div class="navbar">
+        <div class="plus-container">
+            <button class="plus-button nav-but"></button>
+            <button class="list-button nav-but"></button>
+        </div>
+    </div>
+
     <div class="columns">
+
         <div class="col f1">
             <div class="head">
             <h1>Сегодня</h1>
@@ -61,5 +74,8 @@
             </ul>
         </div>
     </div>
+
+
+    <script src="main.js"></script>
 </body>
 </html>
